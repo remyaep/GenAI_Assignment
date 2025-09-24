@@ -1,0 +1,300 @@
+1	hi	यहाँ आओ, बैठो। यहाँ आओ, बैठो। यहाँ आओ, बैठो। यहाँ आओ, बैठो। यहाँ आओ, बैठो। यहाँ आओ, बैठो। यहाँ आओ, बैठो।
+2	en	The weather is nice today. The weather is nice today.
+3	en	The weather is nice today.
+4	en	How are you doing?
+5	en	I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python.
+6	hi-en	Mujhe pizza khana hai. Mujhe pizza khana hai. Mujhe pizza khana hai. Mujhe pizza khana hai.
+7	en	The weather is nice today.
+8	en	I love programming in Python.
+9	en	How are you doing?
+10	hi	मुझे चाय पसंद है।
+11	en	How are you doing?
+12	en	I love programming in Python.
+13	hi-en	Yeh bahut accha hai! Yeh bahut accha hai! Yeh bahut accha hai! Yeh bahut accha hai! Yeh bahut accha hai! Yeh bahut accha hai! Yeh bahut accha hai! Yeh bahut accha hai!
+14	hi-en	Aaj ka plan kya hai? Aaj ka plan kya hai? Aaj ka plan kya hai?
+15	en	I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python.
+16	hi	यहाँ आओ, बैठो।
+17	en	How are you doing? How are you doing? How are you doing? How are you doing? How are you doing? How are you doing? How are you doing?
+18	en	How are you doing? How are you doing? How are you doing? How are you doing?
+19	hi-en	Tu kaisa hai?
+20	hi-en	Aaj ka plan kya hai? Aaj ka plan kya hai? Aaj ka plan kya hai? Aaj ka plan kya hai?
+21	en	The weather is nice today. The weather is nice today. The weather is nice today. The weather is nice today. The weather is nice today.
+22	en	Let's go for a walk.
+23	hi-en	Aaj ka plan kya hai?
+24	hi	क्या हाल है? क्या हाल है? क्या हाल है? क्या हाल है? क्या हाल है? क्या हाल है? क्या हाल है? क्या हाल है?
+25	en	How are you doing? How are you doing? How are you doing? How are you doing? How are you doing? How are you doing? How are you doing?
+26	en	I love programming in Python.
+27	en	The weather is nice today.
+28	en	How are you doing?
+29	hi	यह एक उदाहरण वाक्य है। यह एक उदाहरण वाक्य है। यह एक उदाहरण वाक्य है। यह एक उदाहरण वाक्य है। यह एक उदाहरण वाक्य है। यह एक उदाहरण वाक्य है। यह एक उदाहरण वाक्य है।
+30	en	I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python.
+31	en	How are you doing? How are you doing? How are you doing? How are you doing? How are you doing?
+32	en	The weather is nice today.
+33	hi-en	Aaj ka plan kya hai? Aaj ka plan kya hai? Aaj ka plan kya hai? Aaj ka plan kya hai? Aaj ka plan kya hai? Aaj ka plan kya hai? Aaj ka plan kya hai? Aaj ka plan kya hai?
+34	hi	यहाँ आओ, बैठो।
+35	en	This is a sample sentence.
+36	hi-en	Yeh bahut accha hai!
+37	hi-en	Kal school jaana hai. Kal school jaana hai. Kal school jaana hai. Kal school jaana hai.
+38	en	How are you doing? How are you doing? How are you doing? How are you doing? How are you doing? How are you doing? How are you doing?
+39	hi-en	Kal school jaana hai.
+40	en	This is a sample sentence.
+41	hi-en	Yeh bahut accha hai!
+42	hi-en	Tu kaisa hai? Tu kaisa hai? Tu kaisa hai? Tu kaisa hai?
+43	en	How are you doing? How are you doing? How are you doing? How are you doing? How are you doing?
+44	en	I love programming in Python.
+45	hi-en	Tu kaisa hai?
+46	hi-en	Mujhe pizza khana hai.
+47	hi-en	Tu kaisa hai? Tu kaisa hai? Tu kaisa hai? Tu kaisa hai? Tu kaisa hai? Tu kaisa hai?
+48	en	Let's go for a walk. Let's go for a walk. Let's go for a walk. Let's go for a walk. Let's go for a walk.
+49	hi	यह एक उदाहरण वाक्य है।
+50	hi-en	Mujhe pizza khana hai.
+51	hi-en	Kal school jaana hai. Kal school jaana hai. Kal school jaana hai. Kal school jaana hai. Kal school jaana hai. Kal school jaana hai. Kal school jaana hai. Kal school jaana hai.
+52	hi-en	Yeh bahut accha hai! Yeh bahut accha hai! Yeh bahut accha hai! Yeh bahut accha hai! Yeh bahut accha hai!
+53	en	I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python.
+54	hi-en	Aaj ka plan kya hai?
+55	en	Let's go for a walk.
+56	hi	क्या हाल है? क्या हाल है? क्या हाल है? क्या हाल है?
+57	en	I love programming in Python.
+58	hi-en	Mujhe pizza khana hai.
+59	hi-en	Mujhe pizza khana hai.
+60	hi	मुझे चाय पसंद है।
+61	hi	मुझे चाय पसंद है।
+62	en	Let's go for a walk.
+63	en	This is a sample sentence. This is a sample sentence. This is a sample sentence. This is a sample sentence. This is a sample sentence. This is a sample sentence.
+64	en	Let's go for a walk. Let's go for a walk. Let's go for a walk. Let's go for a walk. Let's go for a walk. Let's go for a walk. Let's go for a walk.
+65	en	How are you doing? How are you doing? How are you doing? How are you doing? How are you doing? How are you doing? How are you doing?
+66	hi-en	Mujhe pizza khana hai. Mujhe pizza khana hai. Mujhe pizza khana hai. Mujhe pizza khana hai. Mujhe pizza khana hai. Mujhe pizza khana hai. Mujhe pizza khana hai.
+67	hi	क्या हाल है?
+68	hi	क्या हाल है? क्या हाल है? क्या हाल है? क्या हाल है? क्या हाल है? क्या हाल है?
+69	en	The weather is nice today. The weather is nice today. The weather is nice today. The weather is nice today. The weather is nice today. The weather is nice today.
+70	en	I love programming in Python. I love programming in Python. I love programming in Python.
+71	en	How are you doing? How are you doing? How are you doing? How are you doing? How are you doing? How are you doing?
+72	en	This is a sample sentence.
+73	hi	आज मौसम अच्छा है।
+74	hi-en	Aaj ka plan kya hai?
+75	hi	क्या हाल है? क्या हाल है? क्या हाल है? क्या हाल है? क्या हाल है?
+76	en	Let's go for a walk. Let's go for a walk. Let's go for a walk. Let's go for a walk. Let's go for a walk. Let's go for a walk.
+77	hi	मुझे चाय पसंद है। मुझे चाय पसंद है। मुझे चाय पसंद है। मुझे चाय पसंद है। मुझे चाय पसंद है। मुझे चाय पसंद है। मुझे चाय पसंद है। मुझे चाय पसंद है।
+78	hi	यह एक उदाहरण वाक्य है।
+79	en	This is a sample sentence.
+80	en	The weather is nice today. The weather is nice today.
+81	hi-en	Kal school jaana hai.
+82	en	I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python.
+83	hi-en	Aaj ka plan kya hai?
+84	en	Let's go for a walk. Let's go for a walk. Let's go for a walk. Let's go for a walk.
+85	hi-en	Yeh bahut accha hai! Yeh bahut accha hai! Yeh bahut accha hai! Yeh bahut accha hai! Yeh bahut accha hai! Yeh bahut accha hai!
+86	hi	क्या हाल है?
+87	hi	मुझे चाय पसंद है।
+88	hi	आज मौसम अच्छा है।
+89	en	How are you doing?
+90	en	This is a sample sentence.
+91	hi	मुझे चाय पसंद है।
+92	hi	आज मौसम अच्छा है। आज मौसम अच्छा है। आज मौसम अच्छा है। आज मौसम अच्छा है। आज मौसम अच्छा है। आज मौसम अच्छा है। आज मौसम अच्छा है। आज मौसम अच्छा है।
+93	en	I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python.
+94	hi-en	Mujhe pizza khana hai.
+95	en	How are you doing?
+96	hi-en	Yeh bahut accha hai! Yeh bahut accha hai!
+97	hi-en	Kal school jaana hai.
+98	hi-en	Kal school jaana hai.
+99	en	This is a sample sentence. This is a sample sentence.
+100	en	I love programming in Python.
+101	hi-en	Kal school jaana hai. Kal school jaana hai.
+102	en	This is a sample sentence. This is a sample sentence. This is a sample sentence.
+103	hi-en	Yeh bahut accha hai!
+104	en	The weather is nice today. The weather is nice today. The weather is nice today. The weather is nice today. The weather is nice today. The weather is nice today. The weather is nice today.
+105	en	Let's go for a walk. Let's go for a walk.
+106	en	The weather is nice today. The weather is nice today. The weather is nice today. The weather is nice today.
+107	en	How are you doing?
+108	hi-en	Kal school jaana hai. Kal school jaana hai. Kal school jaana hai. Kal school jaana hai. Kal school jaana hai. Kal school jaana hai. Kal school jaana hai. Kal school jaana hai.
+109	en	How are you doing? How are you doing?
+110	hi-en	Tu kaisa hai?
+111	hi	यह एक उदाहरण वाक्य है।
+112	en	I love programming in Python.
+113	hi-en	Yeh bahut accha hai!
+114	hi	यह एक उदाहरण वाक्य है। यह एक उदाहरण वाक्य है। यह एक उदाहरण वाक्य है। यह एक उदाहरण वाक्य है।
+115	en	How are you doing? How are you doing? How are you doing? How are you doing?
+116	hi-en	Tu kaisa hai?
+117	hi-en	Mujhe pizza khana hai. Mujhe pizza khana hai. Mujhe pizza khana hai.
+118	hi	यह एक उदाहरण वाक्य है।
+119	hi-en	Mujhe pizza khana hai.
+120	en	Let's go for a walk. Let's go for a walk. Let's go for a walk. Let's go for a walk. Let's go for a walk. Let's go for a walk. Let's go for a walk.
+121	en	This is a sample sentence.
+122	hi	यह एक उदाहरण वाक्य है। यह एक उदाहरण वाक्य है। यह एक उदाहरण वाक्य है। यह एक उदाहरण वाक्य है। यह एक उदाहरण वाक्य है। यह एक उदाहरण वाक्य है। यह एक उदाहरण वाक्य है। यह एक उदाहरण वाक्य है।
+123	hi-en	Yeh bahut accha hai! Yeh bahut accha hai!
+124	hi-en	Aaj ka plan kya hai?
+125	en	The weather is nice today.
+126	en	The weather is nice today. The weather is nice today. The weather is nice today. The weather is nice today. The weather is nice today. The weather is nice today. The weather is nice today. The weather is nice today.
+127	en	I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python.
+128	hi-en	Tu kaisa hai? Tu kaisa hai? Tu kaisa hai? Tu kaisa hai? Tu kaisa hai? Tu kaisa hai?
+129	en	This is a sample sentence. This is a sample sentence. This is a sample sentence. This is a sample sentence. This is a sample sentence. This is a sample sentence.
+130	en	I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python.
+131	hi	मुझे चाय पसंद है।
+132	en	I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python.
+133	en	I love programming in Python. I love programming in Python. I love programming in Python.
+134	en	This is a sample sentence. This is a sample sentence.
+135	hi-en	Yeh bahut accha hai! Yeh bahut accha hai! Yeh bahut accha hai! Yeh bahut accha hai! Yeh bahut accha hai!
+136	en	This is a sample sentence.
+137	en	This is a sample sentence. This is a sample sentence. This is a sample sentence.
+138	hi-en	Mujhe pizza khana hai.
+139	en	How are you doing?
+140	en	How are you doing? How are you doing? How are you doing? How are you doing? How are you doing? How are you doing? How are you doing?
+141	en	The weather is nice today.
+142	en	This is a sample sentence. This is a sample sentence.
+143	en	Let's go for a walk. Let's go for a walk. Let's go for a walk. Let's go for a walk. Let's go for a walk. Let's go for a walk. Let's go for a walk.
+144	en	This is a sample sentence.
+145	hi	यहाँ आओ, बैठो। यहाँ आओ, बैठो।
+146	en	This is a sample sentence.
+147	hi-en	Yeh bahut accha hai!
+148	en	This is a sample sentence. This is a sample sentence. This is a sample sentence.
+149	en	How are you doing?
+150	hi	यह एक उदाहरण वाक्य है।
+151	hi	क्या हाल है?
+152	en	The weather is nice today. The weather is nice today. The weather is nice today. The weather is nice today.
+153	en	Let's go for a walk.
+154	hi	क्या हाल है?
+155	hi-en	Kal school jaana hai. Kal school jaana hai. Kal school jaana hai. Kal school jaana hai. Kal school jaana hai. Kal school jaana hai. Kal school jaana hai.
+156	hi-en	Tu kaisa hai? Tu kaisa hai? Tu kaisa hai?
+157	hi	मुझे चाय पसंद है। मुझे चाय पसंद है। मुझे चाय पसंद है।
+158	hi-en	Mujhe pizza khana hai. Mujhe pizza khana hai.
+159	hi	यह एक उदाहरण वाक्य है। यह एक उदाहरण वाक्य है। यह एक उदाहरण वाक्य है। यह एक उदाहरण वाक्य है। यह एक उदाहरण वाक्य है। यह एक उदाहरण वाक्य है। यह एक उदाहरण वाक्य है। यह एक उदाहरण वाक्य है।
+160	en	This is a sample sentence. This is a sample sentence. This is a sample sentence. This is a sample sentence. This is a sample sentence. This is a sample sentence. This is a sample sentence. This is a sample sentence.
+161	hi-en	Yeh bahut accha hai!
+162	en	How are you doing? How are you doing? How are you doing? How are you doing? How are you doing? How are you doing?
+163	en	How are you doing?
+164	hi-en	Kal school jaana hai.
+165	en	I love programming in Python. I love programming in Python.
+166	en	Let's go for a walk.
+167	hi	यहाँ आओ, बैठो। यहाँ आओ, बैठो। यहाँ आओ, बैठो। यहाँ आओ, बैठो। यहाँ आओ, बैठो। यहाँ आओ, बैठो। यहाँ आओ, बैठो।
+168	hi	मुझे चाय पसंद है।
+169	en	This is a sample sentence.
+170	hi	क्या हाल है? क्या हाल है? क्या हाल है?
+171	hi	आज मौसम अच्छा है।
+172	hi-en	Mujhe pizza khana hai.
+173	en	How are you doing?
+174	hi-en	Tu kaisa hai?
+175	hi-en	Kal school jaana hai. Kal school jaana hai. Kal school jaana hai. Kal school jaana hai.
+176	hi-en	Kal school jaana hai. Kal school jaana hai. Kal school jaana hai.
+177	hi	यह एक उदाहरण वाक्य है।
+178	en	How are you doing? How are you doing? How are you doing? How are you doing? How are you doing? How are you doing?
+179	en	The weather is nice today.
+180	en	How are you doing? How are you doing?
+181	en	I love programming in Python.
+182	en	I love programming in Python.
+183	en	This is a sample sentence.
+184	hi-en	Yeh bahut accha hai!
+185	en	This is a sample sentence.
+186	en	The weather is nice today.
+187	en	I love programming in Python. I love programming in Python. I love programming in Python.
+188	en	This is a sample sentence. This is a sample sentence. This is a sample sentence. This is a sample sentence.
+189	hi-en	Yeh bahut accha hai! Yeh bahut accha hai! Yeh bahut accha hai!
+190	en	How are you doing?
+191	en	The weather is nice today. The weather is nice today. The weather is nice today. The weather is nice today. The weather is nice today. The weather is nice today. The weather is nice today.
+192	en	How are you doing? How are you doing? How are you doing?
+193	en	How are you doing?
+194	hi	आज मौसम अच्छा है। आज मौसम अच्छा है। आज मौसम अच्छा है। आज मौसम अच्छा है। आज मौसम अच्छा है। आज मौसम अच्छा है। आज मौसम अच्छा है। आज मौसम अच्छा है।
+195	hi-en	Mujhe pizza khana hai. Mujhe pizza khana hai. Mujhe pizza khana hai. Mujhe pizza khana hai. Mujhe pizza khana hai.
+196	hi-en	Tu kaisa hai?
+197	hi-en	Yeh bahut accha hai!
+198	hi-en	Tu kaisa hai?
+199	en	I love programming in Python.
+200	hi-en	Tu kaisa hai? Tu kaisa hai? Tu kaisa hai? Tu kaisa hai? Tu kaisa hai? Tu kaisa hai?
+201	en	This is a sample sentence. This is a sample sentence. This is a sample sentence. This is a sample sentence. This is a sample sentence. This is a sample sentence. This is a sample sentence. This is a sample sentence.
+202	hi-en	Tu kaisa hai? Tu kaisa hai?
+203	hi	यहाँ आओ, बैठो। यहाँ आओ, बैठो। यहाँ आओ, बैठो। यहाँ आओ, बैठो। यहाँ आओ, बैठो। यहाँ आओ, बैठो। यहाँ आओ, बैठो। यहाँ आओ, बैठो।
+204	en	Let's go for a walk.
+205	en	How are you doing?
+206	en	I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python.
+207	hi	मुझे चाय पसंद है।
+208	hi-en	Kal school jaana hai.
+209	hi	क्या हाल है? क्या हाल है? क्या हाल है? क्या हाल है? क्या हाल है? क्या हाल है?
+210	hi	आज मौसम अच्छा है।
+211	hi-en	Tu kaisa hai?
+212	hi	मुझे चाय पसंद है।
+213	en	This is a sample sentence. This is a sample sentence. This is a sample sentence. This is a sample sentence.
+214	en	The weather is nice today. The weather is nice today.
+215	en	This is a sample sentence.
+216	en	This is a sample sentence. This is a sample sentence. This is a sample sentence. This is a sample sentence. This is a sample sentence. This is a sample sentence.
+217	en	I love programming in Python.
+218	hi	आज मौसम अच्छा है।
+219	en	This is a sample sentence.
+220	hi-en	Aaj ka plan kya hai?
+221	hi-en	Kal school jaana hai.
+222	en	I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python.
+223	en	How are you doing?
+224	en	The weather is nice today.
+225	en	I love programming in Python.
+226	en	I love programming in Python.
+227	hi	यह एक उदाहरण वाक्य है।
+228	hi-en	Aaj ka plan kya hai?
+229	en	The weather is nice today.
+230	hi-en	Aaj ka plan kya hai?
+231	hi	मुझे चाय पसंद है।
+232	en	I love programming in Python.
+233	en	The weather is nice today.
+234	hi-en	Tu kaisa hai?
+235	en	I love programming in Python.
+236	en	Let's go for a walk. Let's go for a walk.
+237	hi-en	Mujhe pizza khana hai.
+238	en	This is a sample sentence.
+239	hi-en	Kal school jaana hai.
+240	hi-en	Mujhe pizza khana hai. Mujhe pizza khana hai. Mujhe pizza khana hai. Mujhe pizza khana hai. Mujhe pizza khana hai. Mujhe pizza khana hai.
+241	hi-en	Mujhe pizza khana hai. Mujhe pizza khana hai. Mujhe pizza khana hai. Mujhe pizza khana hai. Mujhe pizza khana hai.
+242	hi	मुझे चाय पसंद है।
+243	en	This is a sample sentence. This is a sample sentence. This is a sample sentence. This is a sample sentence. This is a sample sentence. This is a sample sentence.
+244	hi-en	Yeh bahut accha hai! Yeh bahut accha hai!
+245	en	The weather is nice today.
+246	hi-en	Kal school jaana hai. Kal school jaana hai. Kal school jaana hai.
+247	hi-en	Tu kaisa hai? Tu kaisa hai? Tu kaisa hai? Tu kaisa hai?
+248	en	How are you doing?
+249	en	How are you doing?
+250	en	How are you doing? How are you doing? How are you doing? How are you doing? How are you doing? How are you doing? How are you doing? How are you doing?
+251	en	This is a sample sentence. This is a sample sentence. This is a sample sentence. This is a sample sentence. This is a sample sentence. This is a sample sentence. This is a sample sentence.
+252	hi	यह एक उदाहरण वाक्य है।
+253	hi	मुझे चाय पसंद है। मुझे चाय पसंद है। मुझे चाय पसंद है। मुझे चाय पसंद है।
+254	en	I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python.
+255	en	Let's go for a walk.
+256	hi-en	Tu kaisa hai?
+257	hi-en	Mujhe pizza khana hai.
+258	en	The weather is nice today.
+259	hi-en	Tu kaisa hai?
+260	hi	यहाँ आओ, बैठो।
+261	hi-en	Kal school jaana hai.
+262	en	This is a sample sentence.
+263	en	This is a sample sentence.
+264	en	Let's go for a walk. Let's go for a walk. Let's go for a walk. Let's go for a walk.
+265	en	I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python.
+266	hi-en	Tu kaisa hai?
+267	hi	यहाँ आओ, बैठो।
+268	hi-en	Mujhe pizza khana hai.
+269	hi	यहाँ आओ, बैठो। यहाँ आओ, बैठो। यहाँ आओ, बैठो। यहाँ आओ, बैठो। यहाँ आओ, बैठो। यहाँ आओ, बैठो।
+270	hi	यह एक उदाहरण वाक्य है।
+271	hi-en	Tu kaisa hai?
+272	en	The weather is nice today. The weather is nice today. The weather is nice today. The weather is nice today. The weather is nice today.
+273	hi-en	Kal school jaana hai. Kal school jaana hai. Kal school jaana hai.
+274	hi-en	Yeh bahut accha hai! Yeh bahut accha hai! Yeh bahut accha hai! Yeh bahut accha hai! Yeh bahut accha hai! Yeh bahut accha hai!
+275	en	I love programming in Python.
+276	en	I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python.
+277	en	I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python.
+278	en	The weather is nice today. The weather is nice today. The weather is nice today. The weather is nice today. The weather is nice today. The weather is nice today.
+279	en	This is a sample sentence. This is a sample sentence. This is a sample sentence. This is a sample sentence.
+280	hi-en	Tu kaisa hai?
+281	hi-en	Yeh bahut accha hai!
+282	hi	क्या हाल है?
+283	en	How are you doing?
+284	en	This is a sample sentence. This is a sample sentence. This is a sample sentence. This is a sample sentence.
+285	en	I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python.
+286	en	This is a sample sentence.
+287	hi-en	Tu kaisa hai?
+288	en	The weather is nice today.
+289	en	The weather is nice today.
+290	hi-en	Mujhe pizza khana hai.
+291	hi	आज मौसम अच्छा है।
+292	hi-en	Yeh bahut accha hai!
+293	en	The weather is nice today.
+294	en	I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python. I love programming in Python.
+295	hi-en	Mujhe pizza khana hai.
+296	hi	यहाँ आओ, बैठो। यहाँ आओ, बैठो।
+297	hi	आज मौसम अच्छा है।
+298	en	The weather is nice today.
+299	en	How are you doing? How are you doing? How are you doing? How are you doing? How are you doing?
+300	en	How are you doing? How are you doing? How are you doing? How are you doing? How are you doing? How are you doing?
